@@ -1,0 +1,12 @@
+{
+  "name": "grokbot-rich-presence",
+  "private": true,
+  "description": "Grok Bot RPC",
+  "scripts": {
+    "dev": "cargo run --manifest-path src-tauri/Cargo.toml -- --settings",
+    "build": "node scripts/build.js",
+    "test": "cargo test --manifest-path src-tauri/Cargo.toml"
+  },
+  "author": "Inerthel",
+  "license": "MIT"
+}
